@@ -6,3 +6,5 @@ we like best, every pleasure is to be welcomed and every nice avoided. But in ce
 obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always 
 holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures nices to 
 avoid worse nices 
+
+cambio de la nueva rama 
